@@ -228,7 +228,8 @@
      "外為どっとコム",
      "https://www.gaitame.com/media/entry/2026/12/25/163956"
     ]
-   ]
+   ],
+   "rank": 1
   },
   {
    "dir": "bad",
@@ -244,7 +245,8 @@
      "Yahoo!ファイナンス",
      "https://finance.yahoo.co.jp/quote/7013.T"
     ]
-   ]
+   ],
+   "rank": 5
   },
   {
    "dir": "bad",
@@ -256,7 +258,8 @@
      "外為どっとコム",
      "https://www.gaitame.com/media/entry/2026/12/25/163956"
     ]
-   ]
+   ],
+   "rank": 3
   },
   {
    "dir": "bad",
@@ -268,7 +271,8 @@
      "Yahoo!ファイナンス",
      "https://finance.yahoo.co.jp/quote/6324.T"
     ]
-   ]
+   ],
+   "rank": 8
   },
   {
    "dir": "good",
@@ -284,7 +288,8 @@
      "ストップ高銘柄一覧",
      "https://kabu.kininew.net/stopdaka/9042.html"
     ]
-   ]
+   ],
+   "rank": 7
   },
   {
    "dir": "good",
@@ -300,7 +305,8 @@
      "外為どっとコム",
      "https://www.gaitame.com/media/entry/2026/12/25/163956"
     ]
-   ]
+   ],
+   "rank": 2
   },
   {
    "dir": "good",
@@ -312,7 +318,8 @@
      "ウエルスアドバイザー",
      "https://finance.yahoo.co.jp/news/detail/b4002865268485d90396ef8d1e4b807666730f1f"
     ]
-   ]
+   ],
+   "rank": 4
   },
   {
    "dir": "good",
@@ -324,7 +331,8 @@
      "ウエルスアドバイザー",
      "https://finance.yahoo.co.jp/news/detail/b4002865268485d90396ef8d1e4b807666730f1f"
     ]
-   ]
+   ],
+   "rank": 6
   }
  ],
  "growth": [
@@ -353,6 +361,10 @@
      "トウシル",
      "https://finance.yahoo.co.jp/news/detail/9d7936e0ec83acc244ee2305fe30243df8e188ee"
     ]
+   ],
+   "grow": [
+    "+58.8%",
+    "上期の営業利益(前年同期比)"
    ]
   },
   {
@@ -380,6 +392,10 @@
      "トウシル",
      "https://finance.yahoo.co.jp/news/detail/9d7936e0ec83acc244ee2305fe30243df8e188ee"
     ]
+   ],
+   "grow": [
+    "+17.1%",
+    "今期の営業利益予想の増額幅"
    ]
   },
   {
@@ -407,6 +423,10 @@
      "フィジカルAI 50銘柄の整理(note)",
      "https://note.com/kabuemon2025/n/nae3fce3af803"
     ]
+   ],
+   "grow": [
+    "+31%",
+    "人型ロボット向けの上期受注"
    ]
   },
   {
@@ -438,6 +458,10 @@
      "財経新聞",
      "https://www.zaikei.co.jp/article/20261217/882885.html"
     ]
+   ],
+   "grow": [
+    "2,700億円",
+    "増額後の営業利益予想。うち約930億円は不動産の売却益"
    ]
   }
  ],
