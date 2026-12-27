@@ -20,7 +20,9 @@ const draw=()=>{
   app.innerHTML=`<div class="hall" tabindex="0" aria-label="展示室">${items.map((s,i)=>`<section class="ex"><div class="frame">${pic(s)}</div><div class="plate"><h2>${esc(s.title)}</h2><p class="place">${esc(s.place)}</p><p>${esc(s.quip)}</p><button type="button" data-open="${i}">解説を読む</button></div></section>`).join('')}</div><div class="walk"><button type="button" data-walk="-1">前の展示</button><span id="where"></span><button type="button" data-walk="1">次の展示</button></div>`;
   $('.hall').addEventListener('scroll',mark,{passive:true});mark();
 };
-const open=s=>{$('#page').innerHTML=pic(s)+`<div class="body">${story(s)}</div>`;if(!reader.open)reader.showModal()};
+// 端末の「戻る」でも記事だけが閉じるように、開いたときに履歴を1つ足す
+const show=()=>{if(reader.open)return;reader.showModal();try{history.pushState({reader:1},'')}catch{}};
+const open=s=>{$('#page').innerHTML=pic(s)+`<div class="body">${story(s)}</div>`;show()};
 const setDay=async d=>{day=d;try{const r=await fetch(`data/${d}.json`);if(!r.ok)throw 0;items=await r.json()}catch{items=[]}draw()};
 document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b)return;const d=b.dataset;
@@ -30,8 +32,10 @@ document.addEventListener('click',e=>{
   else if(d.saved){open(fav[d.saved]);reader.scrollTop=0}
   else if(b.id==='prev'||b.id==='next')setDay(days[days.indexOf(day)+(b.id==='next'?1:-1)]);
   else if(b.id==='close')reader.close();
-  else if(b.id==='favs'){const l=Object.values(fav);$('#page').innerHTML=`<div class="body"><h2>ツボに入れた記事</h2>${l.length?`<ul>${l.map(s=>`<li><button type="button" data-saved="${esc(s.id)}">${esc(s.title)}</button></li>`).join('')}</ul>`:'<p>まだありません。記事の「ツボに入れる」を押すと、この端末に残ります。</p>'}</div>`;reader.showModal()}
+  else if(b.id==='favs'){const l=Object.values(fav);$('#page').innerHTML=`<div class="body"><h2>ツボに入れた記事</h2>${l.length?`<ul>${l.map(s=>`<li><button type="button" data-saved="${esc(s.id)}">${esc(s.title)}</button></li>`).join('')}</ul>`:'<p>まだありません。記事の「ツボに入れる」を押すと、この端末に残ります。</p>'}</div>`;show()}
 });
+reader.addEventListener('close',()=>{if(history.state?.reader)history.back()});
+addEventListener('popstate',()=>{if(reader.open)reader.close()});
 reader.addEventListener('click',e=>{if(e.target===reader)reader.close()});
 document.addEventListener('keydown',e=>{const s={ArrowLeft:-1,ArrowRight:1}[e.key];if(s&&!reader.open){e.preventDefault();$(`[data-walk="${s}"]`)?.click()}});
 fetch('data/issues.json').then(r=>r.json()).then(l=>{days=l.sort();return setDay(days.at(-1))}).catch(()=>{app.innerHTML='<p class="wait">記事を読み込めませんでした。ページを開き直してください。</p>'});

@@ -45,7 +45,7 @@ article dl{display:grid;grid-template-columns:3em minmax(0,1fr);gap:2px 12px;mar
 footer{border-top:1px solid #fff;padding-top:14px;font-size:15px}
 @media(max-width:760px){.wrap{grid-template-columns:minmax(0,1fr)}.num{font-size:min(46vw,280px)}#list{order:2}#side{display:contents}#want{order:3;margin:0}.cal{order:1}}
 @media(prefers-reduced-motion:reduce){.drop{animation:none}}
-</style></head><body><div class="in">
+</style></head><body><style>.to-home{position:sticky;top:0;z-index:6;display:flex;align-items:center;min-height:44px;padding:0 max(16px,3vw);background:inherit;color:inherit;font-weight:700;text-underline-offset:4px}</style><a class="to-home" href="../">ホームに戻る</a><div class="in">
 <header><h1>今週のイベント</h1><label id="pick"></label></header>
 <div id="week" role="group" aria-label="日を選ぶ"></div>
 <div class="wrap"><div id="side"><div class="cal" id="cal"></div><section id="want" aria-label="行きたい"></section></div><main id="list"><p role="status">イベントを読み込んでいます。</p></main></div>

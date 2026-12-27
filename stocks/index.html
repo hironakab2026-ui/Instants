@@ -30,7 +30,7 @@ dl{display:grid;grid-template-columns:3em 1fr;gap:6px 10px;font-size:15px}dt{fon
 nav{position:fixed;inset:auto 0 0;background:var(--bg);border-top:1px solid var(--ln);z-index:5}nav .w{display:grid;grid-template-columns:repeat(4,1fr)}nav a{min-height:58px;display:grid;place-items:center;font-weight:600;text-decoration:none;color:var(--mut)}nav [aria-current]{color:var(--ink);box-shadow:inset 0 4px var(--sel)}
 footer{margin-top:36px;padding-block:18px}
 @media(min-width:800px){.cmp{display:grid;grid-template-columns:1.250fr 1fr;gap:0 32px;align-items:start}.de{margin:0;padding:20px;border-radius:4px}.map{height:460px}.two{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;align-items:start}}
-</style></head><body>
+</style></head><body><style>.to-home{position:sticky;top:0;z-index:6;display:flex;align-items:center;min-height:44px;padding:0 max(16px,3vw);background:inherit;color:inherit;font-weight:700;text-underline-offset:4px}</style><a class="to-home" href="../">ホームに戻る</a>
 <header><div class="w"><h1>日本株デイリー</h1><label><span class="m">日付 </span><select id="day"></select></label></div></header>
 <main id="app"><p class="w m">レポートを読み込んでいます。</p></main>
 <footer class="w m">公開情報をもとに整理した参考資料で、売買の推奨ではありません。株価と指標は記載日の終値にもとづきます。投資の判断はご自身でお願いします。</footer>

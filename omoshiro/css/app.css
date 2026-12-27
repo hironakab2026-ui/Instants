@@ -18,8 +18,8 @@ a{color:inherit;text-underline-offset:3px}
 .src{font-size:14px}
 dialog{border:0;padding:0;width:min(760px,calc(100vw - 24px));max-height:calc(100dvh - 24px);background:var(--paper);color:var(--ink);overflow:auto}
 dialog::backdrop{background:#000a}
-#page>img{height:auto;aspect-ratio:16/9}.body{padding:24px clamp(16px,4vw,40px) 8px}.body ul{padding-left:20px}.body li button{min-height:44px;text-decoration:underline}
-#close{display:block;min-height:48px;margin:8px auto 20px;padding:0 28px;text-decoration:underline;text-underline-offset:4px}
+#page>img{height:auto;aspect-ratio:16/9}.body{padding:24px clamp(16px,4vw,40px) 28px}.body ul{padding-left:20px}.body li button{min-height:44px;text-decoration:underline}
+#close{position:sticky;top:0;z-index:1;display:block;width:100%;min-height:52px;padding:0 clamp(16px,4vw,40px);background:var(--paper);font-weight:700;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:800px){#top{gap:0 10px}#top h1{flex-basis:100%}#days{gap:4px;margin-right:auto}#days button{padding:0 6px 0 0}#days #next{padding:0 6px}}
 /* 展示室 */
 body{--bg:#5a1a3c;--ink:#fff3f6;--paper:#fff;--focus:#ffd98a;--disp:"Shippori Mincho B1",serif;--dw:700}
