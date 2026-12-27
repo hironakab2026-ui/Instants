@@ -1,0 +1,60 @@
+<!DOCTYPE html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Instants</title>
+<meta name="robots" content="noindex"><meta name="apple-mobile-web-app-title" content="Instants">
+<meta name="description" content="ニュース、おもしろニュース、株式投資、今週のイベントを開く入口です。">
+<link rel="icon" href="icon-512.png"><link rel="apple-touch-icon" href="icon-180.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=BIZ+UDPGothic:wght@400;700&family=IBM+Plex+Sans+JP:wght@600&family=Kaisei+Decol:wght@700&family=Shippori+Mincho+B1:wght@700&display=swap">
+<style>
+/* the dawn is the theme: same sky in light and dark */
+:root{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#17301f;color:#fff;font:16px/1.5 "BIZ UDPGothic","Hiragino Sans",sans-serif;display:flex;flex-direction:column;overflow-x:clip}
+h1,h2,p{margin:0}a{color:inherit;text-decoration:none}svg{display:block}
+.sky{flex:1;position:relative;display:flex;flex-direction:column;min-height:600px}
+header{position:absolute;z-index:1;top:24px;left:clamp(14px,2vw,28px)}
+h1{font-size:clamp(28px,3vw,38px);line-height:1.2}header p{font-size:15px}
+main{flex:1;display:grid;grid-template-columns:repeat(4,1fr)}
+section{background:var(--s);color:var(--t);padding:24px clamp(14px,2vw,28px) 26px;display:flex;flex-direction:column}
+.news{--s:#1f2756;--t:#fff;--f:"BIZ UDPGothic",sans-serif}.omo{--s:#7a3a6c;--t:#fff;--f:"Shippori Mincho B1",serif}
+.stock{--s:#f2925f;--t:#24110a;--f:"IBM Plex Sans JP",sans-serif}.ev{--s:#c4e6f4;--t:#10273a;--f:"Kaisei Decol",serif}
+.app{flex:1;display:flex;flex-direction:column}
+.sun{flex:1;position:relative;min-height:290px}
+.sun svg.d{position:absolute;left:0;bottom:var(--y);width:clamp(120px,15vw,200px);transition:transform .25s}
+.app:hover .d{transform:translateY(-8px)}
+.tm{font-size:clamp(32px,3.8vw,50px);font-weight:700;line-height:1.1;margin-top:14px}.tm small{font-size:15px;font-weight:400;margin-left:4px}
+h2{font:700 clamp(18px,2.4vw,30px)/1.35 var(--f);margin-top:6px;white-space:nowrap}.stock h2{font-weight:600}
+.app:hover h2{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #ffb400;outline-offset:3px}
+.hill{height:44px;background:#17301f}
+@media(max-width:700px){
+.sky{min-height:0}header{position:static;background:#1f2756;padding:18px 16px 2px;display:flex;align-items:baseline;justify-content:space-between}
+main{grid-template-columns:1fr;grid-auto-rows:minmax(136px,1fr)}section{padding:12px 16px;flex-direction:row;align-items:center;gap:8px}
+.app{flex-direction:row;align-items:center;gap:10px}.sun{flex:0 0 72px;min-height:72px}.sun svg.d{width:72px;bottom:0}
+.tm{font-size:26px;margin:0}.tm small{font-size:13px}h2{font-size:clamp(15px,4.4vw,21px);margin-top:2px}.fr{font-size:14px}.hill{height:18px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style></head><body>
+<div class="sky"><header><h1>Instants</h1><p id="today"></p></header><main id="m"></main><div class="hill"></div></div>
+<script>{
+/* each app opens on its newest issue, so this page never needs updating */
+const apps=[
+{k:'news',n:'ニュース',t:'6:55',e:'毎日',u:'news/',bg:'#eef1f2',v:'190 10 330 280'},
+{k:'omo',n:'おもしろニュース',t:'7:00',e:'毎日',u:'omoshiro/',bg:'#4a1230',v:'60 0 390 300'},
+{k:'stock',n:'株式投資',t:'7:30',e:'平日',u:'stocks/',bg:'#e4ecf9',v:'60 0 420 300'},
+{k:'ev',n:'今週のイベント',t:'8:00',e:'木曜',u:'events/',bg:'#c42a21',v:'70 0 360 290'}];
+const now=o=>new Intl.DateTimeFormat('ja-JP',{timeZone:'Asia/Tokyo',...o}).format(new Date);
+const dd=()=>now({day:'numeric'}).replace('日',''),wd=()=>now({weekday:'long'}),tint=()=>({'日曜日':'#c42a21','土曜日':'#1c57a8'})[wd()]||'#1b1b1b';
+const ticks=(x,y,n,s,c)=>Array.from({length:n},(_,i)=>`<path d="M${x+i*s} ${y}v${i%5?12:24}" stroke="${c}" stroke-width="3"/>`).join('');
+const fish=`<path d="M338 98 402 54 394 104 404 150z" fill="#d8402f"/><path d="M130 100C160 40 290 34 350 100 290 166 160 160 130 100z" fill="#ff8a4d"/><path d="M130 100c44 26 160 34 220 0-60 66-190 60-220 0z" fill="#dc5a2c"/><circle cx="178" cy="90" r="15" fill="#fff"/><circle cx="174" cy="91" r="7" fill="#231a00"/><path d="M130 116c14-14 26-2 30 2 8-6 22-10 32 4-10 10-24 8-32 2-8 6-20 6-30-8z" fill="#231a00"/><path d="M150 50h50l4 10h-58zM158 14h34v38h-34z" fill="#231a00"/>`;
+const frame=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M-6 6h340v216H-6z" fill="#2c0a1c"/><path d="M-14-8h340v216H-14z" fill="#d9a93f"/><path d="M-14-8h340l-18 18H4z" fill="#f5d27a"/><path d="M8 14h296v172H8z" fill="#9adbd6"/><path d="M8 150h296v36H8z" fill="#5fb3ae"/><g transform="translate(-52 6) scale(.78)">${fish.replace(/^/,'')}</g></g>`.replace('translate(-52 6) scale(.78)','translate(-50 22) scale(.77)');
+const cal=(x,y,s,d='27',w='日曜日',c='#c42a21')=>`<g transform="translate(${x} ${y}) scale(${s})"><path d="M8 12h160v216H8z" fill="#7d140e"/><path d="M0 216h160v8H0z" fill="#cfc4c0"/><path d="M0 0h160v216H0z" fill="#fff"/><path d="M0 0h160v22H0z" fill="#1b1b1b"/><circle cx="40" cy="11" r="4" fill="#c42a21"/><circle cx="120" cy="11" r="4" fill="#c42a21"/><text x="80" y="140" text-anchor="middle" font-family="Kaisei Decol,serif" font-weight="700" font-size="104" fill="${c}">${d}</text><path d="M14 164h132" stroke="${c}" stroke-width="2"/><text x="80" y="196" text-anchor="middle" font-family="Kaisei Decol,serif" font-weight="700" font-size="22" fill="${c}">${w}</text></g>`;
+const train=`<path d="M0 40h250c40 0 66 26 72 70H0z" fill="#fff"/><path d="M0 82h314l8 28H0z" fill="#c8102e"/><path d="M250 50c26 2 44 14 54 32h-54z" fill="#1c3a4c"/>${[14,62,110,158,206].map(x=>`<path d="M${x} 52h34v24H${x}z" fill="#ffd98a"/>`).join('')}<path d="M0 110h322v8H0z" fill="#5a666d"/>`;
+const pic=()=>({
+stock:`<path d="M20 200 100 140 180 158 270 92 350 108 470 30" fill="none" stroke="#1b62b8" stroke-width="9" stroke-linejoin="round"/>${[[100,140],[180,158],[270,92],[350,108],[470,30]].map(([x,y],i)=>`<circle cx="${x}" cy="${y}" r="13" fill="${i==4?'#e08a00':'#14213a'}"/>`).join('')}<path d="M-400 236H1000v64H-400z" fill="#ffc247"/><path d="M-400 288H1000v12H-400z" fill="#d99518"/>${ticks(-400,236,70,20,'#14213a')}`,
+news:`<path d="M-400 236H1000V300H-400z" fill="#8d999f"/><path d="M-400 236H1000v10H-400z" fill="#ffc21f"/><g transform="translate(-40 78) scale(1.35)">${train}</g><path d="M-400 214h1400v22H-400z" fill="#4a555b"/><path d="M400 40v196M480 40v196" stroke="#4a555b" stroke-width="7"/><path d="M366 16h148v84H366z" fill="#fff" stroke="#8d999f" stroke-width="4"/><path d="M368 66h144v14H368z" fill="#00813a"/><path d="M432 60h16v26h-16z" fill="#fff" stroke="#00713a" stroke-width="4"/><path d="M400 34h80v12h-80z" fill="#15171a"/>`,
+omo:`<path d="M-400 250H1000v50H-400z" fill="#a8703a"/><path d="M-400 250H1000v8H-400z" fill="#d99a58"/>${frame(110,16,.95)}<path d="M40 250v-74M470 250v-74" stroke="#d9a93f" stroke-width="8"/><circle cx="40" cy="172" r="10" fill="#f5d27a"/><circle cx="470" cy="172" r="10" fill="#f5d27a"/><path d="M40 184Q255 284 470 184" fill="none" stroke="#c42a48" stroke-width="10"/>`,
+ev:`<path d="M-400 256H1000v44H-400z" fill="#6f120c"/>${cal(166,14,1.02,dd(),wd(),tint())}<path d="M-400 0Q80 60 150-10M350-10Q440 60 1000 0" fill="none" stroke="#6f120c" stroke-width="4"/>${[[40,30],[455,32]].map(([x,y])=>`<g transform="translate(${x} ${y})"><path d="M-13 0h26v90h-26z" fill="#3b0a05"/><ellipse cy="45" rx="36" ry="38" fill="#ffc53d"/><path d="M10 8c34 12 34 62 0 74 16-22 16-52 0-74z" fill="#e69a17"/></g>`).join('')}`});
+
+const draw=()=>{const pics=pic();
+document.getElementById('today').textContent=now({month:'long',day:'numeric',weekday:'long'});
+document.getElementById('m').innerHTML=apps.map((a,i)=>`<section class="${a.k}"><a class="app" href="${a.u}"><div class="sun" style="--y:${i*17}%"><svg class="d" viewBox="0 0 200 200" aria-hidden="true"><defs><clipPath id="s${a.k}"><circle cx="100" cy="100" r="96"/></clipPath></defs><circle cx="100" cy="100" r="98" fill="${a.bg}"/><g clip-path="url(#s${a.k})"><svg x="${a.k=='stock'?0:-15}" y="16" width="${a.k=='stock'?200:230}" height="184" viewBox="${a.v}" preserveAspectRatio="xMidYMax slice">${pics[a.k]}</svg></g><circle cx="100" cy="100" r="96" fill="none" stroke="#ffe08a" stroke-width="7"/></svg></div><div><p class="tm">${a.t}<small>ごろ</small></p><h2>${a.n}</h2><p class="fr">${a.e}更新</p></div></a></section>`).join('')};
+draw();let last=now({day:'numeric'});setInterval(()=>{const d=now({day:'numeric'});if(d!==last){last=d;draw()}},6e4);
+}</script></body></html>

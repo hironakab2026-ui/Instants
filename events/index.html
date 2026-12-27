@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<title>今週のイベント</title>
+<meta name="robots" content="noindex"><link rel="icon" href="../icon-512.png"><link rel="apple-touch-icon" href="../icon-180.png">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;800&display=swap">
+<style>
+:root{color-scheme:light;--red:#cf2e24;--ink:#1b1b1b}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:#fff;font:500 16px/1.7 'Shippori Mincho B1','Hiragino Mincho ProN','Yu Mincho',serif;overflow-x:clip;line-break:strict}
+h1,h2,p,dl,dd,ul{margin:0;padding:0}h1,h2{font-weight:800;word-break:auto-phrase;text-wrap:balance}
+button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}a{color:inherit}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.in{max-width:1180px;margin:auto;padding:clamp(18px,3vw,40px) max(16px,4vw) 64px}
+header{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:center;margin-bottom:16px}
+h1{font-size:24px}
+select{font:inherit;font-size:16px;min-height:44px;color:#fff;background:var(--red);border:1px solid #fff;border-radius:0;padding:0 10px}
+#week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border:1px solid #fff;margin-bottom:clamp(22px,3vw,36px)}
+#week button{border:0;border-left:1px solid #fff;background:none;padding:6px 2px 8px;min-height:64px;line-height:1.35}
+#week button:first-child{border-left:0}#week b{display:block;font-size:22px;font-weight:800}
+#week button[aria-pressed=true]{background:#fff;color:var(--ink)}#week small{font-size:13px}
+.wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:start}
+.leaf{background:#fff;color:var(--ink);text-align:center;box-shadow:0 5px 0 #f1e9e4,0 10px 0 #ddd0c9,0 15px 0 #f1e9e4,0 20px 0 #b9a79f;padding:0 20px 24px}
+.bind{margin:0 -20px;height:34px;background:var(--ink);display:flex;justify-content:space-around;align-items:center}
+.bind i{width:12px;height:12px;border-radius:50%;background:var(--red)}
+.ym{display:flex;justify-content:space-between;font-size:18px;padding-top:14px;font-weight:800}
+.num{font-size:clamp(170px,26vw,320px);line-height:1;font-weight:800;letter-spacing:-.05em}
+.wd{font-size:28px;font-weight:800;border-top:3px double;padding-top:12px}
+.sat{color:#1b56a8}.sun{color:var(--red)}
+.turn{display:flex;gap:10px;margin-top:38px}
+.turn button{min-height:48px;flex:1;border:1px solid #fff;background:none;font-weight:800}.turn button:disabled{opacity:.5;cursor:default}
+.drop{animation:drop .32s ease-out}@keyframes drop{from{transform:translateY(-14px) rotate(-1.5deg)}}
+#want{margin-top:30px}#want h2{font-size:20px;margin-bottom:6px}
+#want li{list-style:none;border-top:1px solid #fff}#want li button{border:0;background:none;width:100%;min-height:48px;text-align:left;padding:8px 0;text-decoration:underline;text-underline-offset:4px}
+#list>h2{font-size:clamp(26px,3vw,36px);line-height:1.3;margin-bottom:14px}
+#kinds{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+#kinds button{min-height:44px;padding:0 13px;border:1px solid #fff;background:none;font-size:15px}#kinds button[aria-pressed=true]{background:var(--ink);border-color:var(--ink)}
+article{border-top:1px solid #fff;padding:20px 0 24px}
+article h2{font-size:clamp(23px,2.6vw,31px);line-height:1.35;margin:2px 0 8px}
+.tm{font-size:19px;font-weight:800}.k{font-size:15px}
+article dl{display:grid;grid-template-columns:3em minmax(0,1fr);gap:2px 12px;margin:10px 0 0}dt{font-weight:800}
+.act{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;margin-top:14px}
+.act button{min-height:44px;padding:0 18px;font-weight:800;border:2px solid #fff;background:none}.act button[aria-pressed=true]{background:#fff;color:var(--red)}
+.act a{min-height:44px;display:inline-flex;align-items:center;font-weight:800;text-underline-offset:4px}
+footer{border-top:1px solid #fff;padding-top:14px;font-size:15px}
+@media(max-width:760px){.wrap{grid-template-columns:minmax(0,1fr)}.num{font-size:min(46vw,280px)}#list{order:2}#side{display:contents}#want{order:3;margin:0}.cal{order:1}}
+@media(prefers-reduced-motion:reduce){.drop{animation:none}}
+</style></head><body><div class="in">
+<header><h1>今週のイベント</h1><label id="pick"></label></header>
+<div id="week" role="group" aria-label="日を選ぶ"></div>
+<div class="wrap"><div id="side"><div class="cal" id="cal"></div><section id="want" aria-label="行きたい"></section></div><main id="list"><p role="status">イベントを読み込んでいます。</p></main></div>
+</div><script>{
+// データは weeks.json。週を足すと一覧で選べる。最初に開くのは今日を含む週、なければ最新の週。
+const $=i=>document.getElementById(i),W='日月火水木金土';
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt()+';');
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const dt=s=>{const[y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const add=(s,n)=>{const d=dt(s);d.setDate(d.getDate()+n);return iso(d)};
+const jp=s=>{const d=dt(s);return`${d.getMonth()+1}月${d.getDate()}日(${W[d.getDay()]})`};
+const web=u=>/^https:\/\//.test(u||'')?u:'';
+let weeks=[],w=0,day='',kind='すべて',want=[],flip=false;
+try{want=JSON.parse(localStorage.getItem('ev-want')||'[]')}catch{}
+if(!Array.isArray(want))want=[];
+const on=(e,d)=>e.from<=d&&(e.to||e.from)>=d,fit=e=>kind=='すべて'||e.kind==kind;
+const first=x=>{const t=iso(new Date());return t>=x.start&&t<=add(x.start,6)?t:x.start};
+function draw(){
+const x=weeks[w],days=[0,1,2,3,4,5,6].map(n=>add(x.start,n)),d=dt(day),c=d.getDay()==6?'sat':d.getDay()==0?'sun':'';
+const kinds=['すべて',...new Set(x.events.map(e=>e.kind))];
+const l=x.events.filter(e=>on(e,day)&&fit(e)).sort((a,b)=>!!a.to-!!b.to);
+const f=document.activeElement?.dataset?.f;
+$('pick').innerHTML=weeks.length>1?`<select id="wk" aria-label="週を選ぶ">${weeks.map((v,i)=>`<option value="${i}" ${i==w?'selected':''}>${jp(v.start)}〜${jp(add(v.start,6))}</option>`).join('')}</select>`:`${jp(x.start)}〜${jp(days[6])}`;
+$('week').innerHTML=days.map(v=>{const n=x.events.filter(e=>on(e,v)&&fit(e)).length;return`<button data-day="${v}" data-f="d${v}" aria-pressed="${v==day}" aria-label="${jp(v)} ${n}件"><small>${W[dt(v).getDay()]}</small><b>${dt(v).getDate()}</b><small>${n}件</small></button>`}).join('');
+$('cal').innerHTML=`<div class="leaf ${flip?'drop':''}"><div class="bind"><i></i><i></i><i></i><i></i></div><div class="ym"><span>${d.getFullYear()}年</span><span>${d.getMonth()+1}月</span></div><div class="num ${c}">${d.getDate()}</div><div class="wd ${c}">${W[d.getDay()]}曜日</div></div><div class="turn"><button data-turn="-1" data-f="prev" ${day==days[0]?'disabled':''}>前の日</button><button data-turn="1" data-f="next" ${day==days[6]?'disabled':''}>次の日をめくる</button></div>`;
+const ws=x.events.filter(e=>want.includes(e.id));
+$('want').innerHTML=`<h2>行きたい</h2>${ws.length?`<ul>${ws.map(e=>`<li><button data-day="${esc(e.from)}" data-all data-f="g${esc(e.id)}">${jp(e.from)} ${esc(e.title)}</button></li>`).join('')}</ul>`:'<p>「行きたいに入れる」を押すと、ここに並びます。</p>'}`;
+$('list').innerHTML=`<h2>${l.length?`${jp(day)}のイベントは${l.length}件`:`${jp(day)}に合うイベントはありません`}</h2><div id="kinds" role="group" aria-label="種類で絞り込む">${kinds.map(k=>`<button data-kind="${esc(k)}" data-f="k${esc(k)}" aria-pressed="${k==kind}">${esc(k)}</button>`).join('')}</div>${l.map(e=>{const y=want.includes(e.id);return`<article><p class="tm">${esc(e.time)}</p><h2>${esc(e.title)}</h2><p class="k">${esc(e.kind)}${e.to?`、${jp(e.to)}まで`:''}</p><p>${esc(e.about)}</p><dl><dt>場所</dt><dd>${esc(e.place)}</dd><dt>料金</dt><dd>${esc(e.price)}</dd>${e.like?`<dt>理由</dt><dd>${esc(e.like)}</dd>`:''}</dl><div class="act"><button data-want="${esc(e.id)}" data-f="w${esc(e.id)}" aria-pressed="${y}">${y?'行きたいに入れました':'行きたいに入れる'}</button>${web(e.url)?`<a href="${esc(e.url)}" target="_blank" rel="noopener">${esc(e.link||'公式ページ')}を開く</a>`:''}</div></article>`}).join('')||'<p>別の日をめくるか、「すべて」を選んでください。</p>'}<footer>${esc(x.note)} ${jp(x.issued)}に調べた内容です。行く前に公式ページで確認してください。</footer>`;
+if(f)[...document.querySelectorAll('[data-f]')].find(b=>b.dataset.f==f)?.focus({preventScroll:true});flip=false}
+document.addEventListener('click',v=>{const b=v.target.closest('button');if(!b||!weeks.length)return;const g=b.dataset;
+if(g.day){flip=g.day!=day;day=g.day;if('all'in g)kind='すべて'}if(g.turn){flip=true;day=add(day,+g.turn)}if(g.kind)kind=g.kind;
+if(g.want){want=want.includes(g.want)?want.filter(i=>i!=g.want):[...want,g.want];try{localStorage.setItem('ev-want',JSON.stringify(want))}catch{}}
+draw()});
+document.addEventListener('change',v=>{if(v.target.id=='wk'){w=+v.target.value;day=first(weeks[w]);kind='すべて';draw()}});
+(async()=>{try{const r=await fetch('weeks.json');if(!r.ok)throw 0;weeks=(await r.json()).sort((a,b)=>b.start.localeCompare(a.start));const t=iso(new Date());w=Math.max(0,weeks.findIndex(x=>t>=x.start&&t<=add(x.start,6)));day=first(weeks[w]);draw()}catch{weeks=[];$('list').innerHTML='<p role="alert">イベントを読み込めませんでした。ページを開き直してください。</p>'}})();
+}</script></body></html>
