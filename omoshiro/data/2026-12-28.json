@@ -21,7 +21,8 @@
     "name": "Wood Central（英語）",
     "url": "https://woodcentral.com.au/gavle-goat-new-timber-frame/"
    }
-  ]
+  ],
+  "c": "#ffb27a"
  },
  {
   "id": "2026-12-28-2",
@@ -41,7 +42,12 @@
     "name": "まいどなニュース",
     "url": "https://maidonanews.jp/article/17167218"
    }
-  ]
+  ],
+  "c": "#8fd0cc",
+  "react": {
+   "n": "15万",
+   "u": "いいね"
+  }
  },
  {
   "id": "2026-12-28-3",
@@ -61,7 +67,8 @@
     "name": "まいどなニュース",
     "url": "https://maidonanews.jp/article/17125241"
    }
-  ]
+  ],
+  "c": "#c9b6ff"
  },
  {
   "id": "2026-12-28-4",
@@ -85,7 +92,8 @@
     "name": "論文（PLOS One、英語）",
     "url": "https://doi.org/10.1371/journal.pone.0362752"
    }
-  ]
+  ],
+  "c": "#ff9fb2"
  },
  {
   "id": "2026-12-28-5",
@@ -105,6 +113,7 @@
     "name": "PennLive（英語）",
     "url": "https://www.yahoo.com/lifestyle/pets-animals/articles/pizza-loving-squirrel-climbs-tree-091217204.html"
    }
-  ]
+  ],
+  "c": "#ffd36b"
  }
 ]

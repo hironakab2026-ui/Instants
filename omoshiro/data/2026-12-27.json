@@ -25,7 +25,8 @@
     "name": "MediaDogs",
     "url": "https://mediadogs.jp/2026/12/25/higashimatsuyama-tullys-deer/"
    }
-  ]
+  ],
+  "c": "#ffb27a"
  },
  {
   "id": "2026-12-27-2",
@@ -45,7 +46,8 @@
     "name": "NL Times（英語、動画あり）",
     "url": "https://nltimes.nl/2026/12/24/video-white-christmas-lidl-warehouse-foam-fire-extinguishers-keep-going"
    }
-  ]
+  ],
+  "c": "#ffd36b"
  },
  {
   "id": "2026-12-27-3",
@@ -69,7 +71,8 @@
     "name": "iHeart（英語）",
     "url": "https://k103.iheart.com/content/2026-12-26-idaho-man-stuffs-nearly-7-pounds-of-mistletoe-in-his-beard-for-world-record/"
    }
-  ]
+  ],
+  "c": "#8fd0cc"
  },
  {
   "id": "2026-12-27-4",
@@ -89,7 +92,8 @@
     "name": "まいどなニュース",
     "url": "https://maidonanews.jp/article/17157717"
    }
-  ]
+  ],
+  "c": "#ff9fb2"
  },
  {
   "id": "2026-12-27-5",
@@ -109,6 +113,7 @@
     "name": "NBC Right Now（英語）",
     "url": "https://www.nbcrightnow.com/news/chimpanzee-safely-returns-to-sanctuary-after-brief-escape-from-chimpanzee-sanctuary-northwest/article_a3a87943-84fd-4b61-84a8-352232a4a69d.html"
    }
-  ]
+  ],
+  "c": "#9fc0ff"
  }
 ]
