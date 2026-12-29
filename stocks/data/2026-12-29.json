@@ -111,15 +111,15 @@
   ],
   [
    "NYダウ",
-   "50,460.92",
-   -0.04,
-   "29日の取引終了の直前"
+   "50,455.94",
+   -0.05,
+   "29日"
   ],
   [
    "ナスダック",
-   "24,916.09",
-   -0.7,
-   "29日の取引終了の直前"
+   "24,936.33",
+   -0.61,
+   "29日"
   ],
   [
    "米SOX(半導体)",
@@ -134,7 +134,7 @@
   "down": 412,
   "turnover": "5兆3,732億円"
  },
- "outlook": "29日の米国株は、金利の上昇とAI関連株への不安から小幅に下げました。フィスコは、米国の半導体株の反発が続き、国内の買いが大納会まで持続するかを焦点に挙げています。12月22日の高値6万1,653円を上回れば来年の上昇への期待が高まる、との見方もあります。",
+ "outlook": "29日の米国株は、金利の上昇とAI関連株への不安から小幅に下げ、半導体株も売られました。フィスコは、米国の半導体株の反発が続き、国内の買いが大納会まで持続するかを焦点に挙げています。12月22日の高値6万1,653円を上回れば来年の上昇への期待が高まる、との見方もあります。",
  "events": [
   [
    "12/30(水)",
@@ -191,12 +191,16 @@
    "https://www.zaikei.co.jp/article/20261230/884977.html"
   ],
   [
-   "Business Upturn(米国株)",
-   "https://businessupturn.com/usa/money/us-markets/us-stocks-slip-on-tuesday-as-nasdaq-leads-decline-2"
+   "CP24(米国株)",
+   "https://www.cp24.com/news/money/2026/12/29/stocks-close-lower-on-wall-street-as-another-pullback-in-big-tech-shares-weighs-on-market/"
   ],
   [
-   "Eurasia Business News(米国株)",
-   "https://eurasiabusinessnews.com/2026/12/29/stock-market-today-december-29-2026-treasury-yields-rise-and-stocks-slip-as-the-santa-rally-stalls/"
+   "The Company Chronicle(米国株)",
+   "https://thecompanychronicle.com/story/stocks-close-death-cross-sp500-dow-yields-5-07-december-29-2026"
+  ],
+  [
+   "ナスダック(SOX)",
+   "https://indexes.nasdaqomx.com/Index/History/SOX"
   ],
   [
    "ザイ・オンライン",
