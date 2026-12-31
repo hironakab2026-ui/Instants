@@ -1,9 +1,20 @@
 {
  "date": "2026-12-31",
- "hero": "hussar",
- "title": "ミント色とナポレオンジャケットが、若い世代の調査で上位に",
- "lead": "15歳から24歳の女性676人の調査で、ファッション部門の1位はミント色の服、3位はナポレオン風のデザインでした。新商品は、元日にユニクロとセオリーのダウンが発売されます。",
+ "hero": "gal",
+ "title": "SNSの1位は、ミントコアとホビ系",
+ "lead": "SNSコミュニティのフォロワーが答えた投票では、JKと韓国好きの1位がミントコア、オタクとガーリーの1位がホビ系でした。TikTokでは着こなしの前後を見せる動画が9.9億回再生されています。",
+ "how": "SNSの再生回数や投稿数と、SNSのフォロワーへのアンケートから選んでいます。",
  "photos": {
+  "gal": {
+   "alt": "博多の祭りで展示された、2体のマネキンが着るギャルの衣装",
+   "pos": "35% 45%",
+   "title": "Hakata Gal Union's Costume1",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC0",
+   "licurl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "url": "https://commons.wikimedia.org/wiki/File:Hakata_Gal_Union%27s_Costume1.jpg",
+   "heropos": "50% 35%"
+  },
   "hussar": {
    "alt": "飾りひもが並ぶ紺色の軍服の上着",
    "pos": "50% 20%",
@@ -13,32 +24,23 @@
    "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Jakke,_husaruniform,_Norsk_Folkemuseum,_NF.1915-0457A,_bilde_1.jpg"
   },
-  "fleece": {
-   "alt": "店に掛かったもこもこのフリース",
-   "pos": "50% 60%",
-   "title": "UNIQLOのもこもこ (54941286463)",
-   "by": "Masahiko OHKUBO from Kobe, Japan",
-   "lic": "CC BY 4.0",
-   "licurl": "https://creativecommons.org/licenses/by/4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:UNIQLO%E3%81%AE%E3%82%82%E3%81%93%E3%82%82%E3%81%93_(54941286463).jpg"
+  "dot": {
+   "alt": "白いえりの付いた茶色の水玉のミニワンピース",
+   "pos": "50% 30%",
+   "title": "1960s brown and white spotted minidress by Biba",
+   "by": "Peloponnesian Folklore Foundation",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:1960s_brown_and_white_spotted_minidress_by_Biba.jpg"
   },
-  "casio": {
-   "alt": "カシオのデジタル腕時計",
+  "neck": {
+   "alt": "ピンクの布に並ぶネックレス",
    "pos": "50% 50%",
-   "title": "Casio F-91 W and boombox Sanyo-M4500KE 2020",
-   "by": "VSchagow",
-   "lic": "CC BY-SA 4.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Casio_F-91_W_and_boombox_Sanyo-M4500KE_2020.jpg"
-  },
-  "skirt": {
-   "alt": "プリーツスカートをはいた店のマネキン",
-   "pos": "20% 60%",
-   "title": "HK TKO Tseung Kwan O PopCorn mall shop UNIQLO Clothing August 2021 SS2 024",
-   "by": "Rouardsiam 002",
-   "lic": "CC BY-SA 4.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:HK_TKO_Tseung_Kwan_O_PopCorn_mall_shop_UNIQLO_Clothing_August_2021_SS2_024.jpg"
+   "title": "365 Layered",
+   "by": "hyacinth50",
+   "lic": "CC BY 2.0",
+   "licurl": "https://creativecommons.org/licenses/by/2.0",
+   "url": "https://commons.wikimedia.org/wiki/File:365_Layered.jpg"
   },
   "down": {
    "alt": "展示されたダウンジャケットとコート",
@@ -66,15 +68,6 @@
    "lic": "CC BY-SA 4.0",
    "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
    "url": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_Osaka_Midosuji_Street.jpg"
-  },
-  "flannel": {
-   "alt": "ラックに掛かったチェックのネルシャツ",
-   "pos": "30% 50%",
-   "title": "Flannel shirts in Longreach, Queensland, 2024, 01",
-   "by": "Kgbo",
-   "lic": "CC BY-SA 4.0",
-   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
-   "url": "https://commons.wikimedia.org/wiki/File:Flannel_shirts_in_Longreach,_Queensland,_2024,_01.jpg"
   }
  },
  "new": [
@@ -199,123 +192,126 @@
  ],
  "trend": [
   {
+   "big": "ミントコア",
    "color": "#a9dcc3",
-   "cap": "ミントグリーンの色見本",
-   "t": "ミント色の服",
-   "price": "ファッション部門1位(女性676人の調査)",
-   "b": "服、バッグ、靴、ネイルまでミントグリーンでそろえる「ミントコア」です。白やデニムと合わせやすい色とされています。調査は2026年9月から10月です。",
+   "t": "ミントコア",
+   "price": "8つの界隈のうち6つで3位以内",
+   "b": "服や小物をミントグリーンでそろえる着こなしです。JK界隈と韓国界隈では1位でした。SNSアカウント9つのフォロワーに聞いた、5,841件の回答の順位です。",
    "src": [
     [
-     "SHIBUYA109 lab. トレンド大賞2026",
-     "https://www.shibuya109.co.jp/shibuya109lab/reports/261110/"
+     "WE LABO 界隈別トレンドランキング2026",
+     "https://note.com/welabo_official/n/nfe1c9cd6aa30"
+    ]
+   ]
+  },
+  {
+   "img": "neck",
+   "cap": "アクセサリーの参考写真",
+   "t": "「Wearing vs Styling」",
+   "price": "TikTokなどで合計9.9億回再生",
+   "b": "普通に着た姿から、小物を足して仕上げた姿に切り替える動画です。1,832本が投稿されました。12月28日の時点で、新しく投稿する人は前の週より減っています。",
+   "src": [
+    [
+     "Virlo",
+     "https://virlo.ai/trends/wearing-vs-styling-outfit"
+    ]
+   ]
+  },
+  {
+   "big": "ホビ系",
+   "color": "#f3b9cd",
+   "t": "ホビ系",
+   "price": "3つの界隈で1位",
+   "b": "好きなものを見せる「ホビ垢」の世界観から生まれた、SNS映えするガーリーな着こなしです。二次元オタク、三次元オタク、ガーリーの3界隈で1位でした。",
+   "src": [
+    [
+     "WE LABO 界隈別トレンドランキング2026",
+     "https://note.com/welabo_official/n/nfe1c9cd6aa30"
+    ]
+   ]
+  },
+  {
+   "img": "dot",
+   "cap": "1960年代のビバのワンピース。水玉の参考写真",
+   "t": "ドット柄",
+   "price": "4つの界隈で3位以内",
+   "b": "2025年から続く流行です。ダンサー界隈で1位、JK、韓国、三次元オタクの界隈で2位でした。",
+   "src": [
+    [
+     "WE LABO 界隈別トレンドランキング2026",
+     "https://note.com/welabo_official/n/nfe1c9cd6aa30"
+    ]
+   ]
+  },
+  {
+   "img": "gal",
+   "cap": "博多のギャルの団体の衣装",
+   "t": "平成ギャル",
+   "price": "ギャル界隈で1位",
+   "b": "二次元オタク界隈でも「平成ファッション」が2位に入りました。",
+   "src": [
+    [
+     "WE LABO 界隈別トレンドランキング2026",
+     "https://note.com/welabo_official/n/nfe1c9cd6aa30"
     ]
    ]
   },
   {
    "img": "hussar",
-   "cap": "デザインのもとになった軍服(ノルウェーの博物館所蔵)",
+   "cap": "軍服の参考写真(ノルウェーの博物館所蔵)",
    "t": "ナポレオンジャケット",
-   "price": "同じ調査で3位",
-   "b": "FASHIONSNAPも下半期の注目アイテムに選びました。スナイデルの1着は約1か月で全色が売り切れています。",
+   "price": "4つの界隈で3位以内",
+   "b": "軍服風のボタンや飾りが付いた上着です。ギャル界隈で2位、韓国、地雷、ガーリーの界隈で3位でした。",
    "src": [
     [
-     "SHIBUYA109 lab. トレンド大賞2026",
-     "https://www.shibuya109.co.jp/shibuya109lab/reports/261110/"
-    ],
-    [
-     "FASHIONSNAP 2026年下半期のアイテム",
-     "https://www.fashionsnap.com/article/2026-second-half-items/"
-    ]
-   ]
-  },
-  {
-   "img": "fleece",
-   "cap": "ユニクロの店に並ぶフリース",
-   "t": "フリース",
-   "price": "ドン・キホーテは計画の120%超",
-   "b": "11月までの売れ行きの数字です。FASHIONSNAPは、平成を懐かしむ流行、暖冬、物価高を理由に挙げています。",
-   "src": [
-    [
-     "FASHIONSNAP 2026年下半期のアイテム",
-     "https://www.fashionsnap.com/article/2026-second-half-items/"
-    ]
-   ]
-  },
-  {
-   "img": "casio",
-   "cap": "カシオ F-91W",
-   "t": "カシオの手ごろな腕時計",
-   "price": "時計の売上 25.8%増",
-   "b": "2026年4月から9月のカシオの時計事業の数字で、1,078億円でした。多くが数千円のモデルが、世界で人気だと伝えています。",
-   "src": [
-    [
-     "FASHIONSNAP 2026年下半期のアイテム",
-     "https://www.fashionsnap.com/article/2026-second-half-items/"
-    ]
-   ]
-  },
-  {
-   "img": "flannel",
-   "cap": "ネルシャツの参考写真",
-   "t": "ネルシャツとチェックシャツ",
-   "price": "古着店JAMの売上の伸び 1位と2位",
-   "b": "2025年12月から2026年11月までの売上を、前の年と比べた順位です。3位は半袖ポロシャツ、4位はチノパンでした。",
-   "src": [
-    [
-     "WWDJAPAN",
-     "https://www.wwdjapan.com/articles/2584552"
-    ]
-   ]
-  },
-  {
-   "img": "skirt",
-   "cap": "スカートの参考写真(香港の店)",
-   "t": "スカート",
-   "price": "2027年春夏の仕入れ 16%増",
-   "b": "卸売りサービスJoorで小売店が注文した量を、前の年の春夏と比べた数字です。長さがわかるスカートの51%がミディ丈でした。",
-   "src": [
-    [
-     "FashionUnited",
-     "https://fashionunited.jp/news/fashion/2027nian-chun-xia-sukatotorendo-siruetutonoshua-xin-niban-ixiao-mai-nomai-ifu-kega16-zeng/20261111580678"
+     "WE LABO 界隈別トレンドランキング2026",
+     "https://note.com/welabo_official/n/nfe1c9cd6aa30"
     ]
    ]
   }
  ],
  "next": [
   {
-   "d": "レディース",
-   "t": "緑とメタリックの色、まっすぐなジーンズ",
-   "b": "FashionUnitedが2027年春夏のショーから挙げた流行です。緑はシャネル、プラダ、ロエベ、メタリックはサンローラン、ディオール、バルマンに出ました。",
+   "d": "検索 185%増",
+   "t": "ストライプのラガーシャツ",
+   "b": "Pinterestが2027年の流行として挙げた「Preppy Trekker」の検索語です。登山風の服も115%増えています。",
    "src": [
     [
-     "FashionUnited 2027年春夏",
-     "https://fashionunited.jp/specials/spring-summer-2027-fashion-trends"
+     "Pinterest Predicts 2027",
+     "https://newsroom.pinterest.com/news/pinterest-predicts-2027/"
     ]
    ]
   },
   {
-   "d": "メンズ",
-   "t": "茶やベージュの「デザートカラー」、赤と黒、細身の服",
-   "b": "FASHIONSNAPが2027年春夏のメンズのショーから挙げた流行です。ゆったりした服も多く、二極化していると書いています。",
+   "d": "検索 140%増",
+   "t": "細い金属フレームのメガネ",
+   "b": "Pinterestの「Cyber Grime」の検索語です。",
    "src": [
     [
-     "色と素材",
-     "https://www.fashionsnap.com/article/menstrend-27ss-color/"
-    ],
-    [
-     "アイテムとスタイル",
-     "https://www.fashionsnap.com/article/menstrend-27ss-item/"
+     "Pinterest Predicts 2027",
+     "https://newsroom.pinterest.com/news/pinterest-predicts-2027/"
     ]
    ]
   },
   {
-   "d": "Z世代",
-   "t": "チャイナボタンなどの東洋風、小鹿柄、バラのモチーフ",
-   "b": "SHIBUYA109 lab.の2027年の予測です。有効回答は15歳から24歳の女性40人と少なめです。",
+   "d": "検索 125%増",
+   "t": "2010年代のファッション",
+   "b": "Pinterestの「Extradressed」の検索語です。いつと比べた数字かは、発表に書かれていません。",
    "src": [
     [
-     "SHIBUYA109 lab. トレンド予測2027",
-     "https://www.shibuya109.co.jp/shibuya109lab/reports/20261208/"
+     "Pinterest Predicts 2027",
+     "https://newsroom.pinterest.com/news/pinterest-predicts-2027/"
+    ]
+   ]
+  },
+  {
+   "d": "高校生が予想",
+   "t": "冷都女コーデ",
+   "b": "白黒やグレーに、ジャケット、細身の服、革の小物を合わせる着こなしです。15歳から18歳の200人に聞いた調査で、次の流行に挙がりました。",
+   "src": [
+    [
+     "渋谷トレンドリサーチ",
+     "https://prtimes.com/main/html/rd/p/000000226.000026876.html"
     ]
    ]
   }
