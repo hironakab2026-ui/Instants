@@ -1,0 +1,323 @@
+{
+ "date": "2026-12-31",
+ "hero": "hussar",
+ "title": "ミント色とナポレオンジャケットが、若い世代の調査で上位に",
+ "lead": "15歳から24歳の女性676人の調査で、ファッション部門の1位はミント色の服、3位はナポレオン風のデザインでした。新商品は、元日にユニクロとセオリーのダウンが発売されます。",
+ "photos": {
+  "hussar": {
+   "alt": "飾りひもが並ぶ紺色の軍服の上着",
+   "pos": "50% 20%",
+   "title": "Jakke, husaruniform, Norsk Folkemuseum, NF.1915-0457A, bilde 1",
+   "by": "Norwegian Museum of Cultural History / Anne-Lise Reinsfelt",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Jakke,_husaruniform,_Norsk_Folkemuseum,_NF.1915-0457A,_bilde_1.jpg"
+  },
+  "fleece": {
+   "alt": "店に掛かったもこもこのフリース",
+   "pos": "50% 60%",
+   "title": "UNIQLOのもこもこ (54941286463)",
+   "by": "Masahiko OHKUBO from Kobe, Japan",
+   "lic": "CC BY 4.0",
+   "licurl": "https://creativecommons.org/licenses/by/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:UNIQLO%E3%81%AE%E3%82%82%E3%81%93%E3%82%82%E3%81%93_(54941286463).jpg"
+  },
+  "casio": {
+   "alt": "カシオのデジタル腕時計",
+   "pos": "50% 50%",
+   "title": "Casio F-91 W and boombox Sanyo-M4500KE 2020",
+   "by": "VSchagow",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Casio_F-91_W_and_boombox_Sanyo-M4500KE_2020.jpg"
+  },
+  "skirt": {
+   "alt": "プリーツスカートをはいた店のマネキン",
+   "pos": "20% 60%",
+   "title": "HK TKO Tseung Kwan O PopCorn mall shop UNIQLO Clothing August 2021 SS2 024",
+   "by": "Rouardsiam 002",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:HK_TKO_Tseung_Kwan_O_PopCorn_mall_shop_UNIQLO_Clothing_August_2021_SS2_024.jpg"
+  },
+  "down": {
+   "alt": "展示されたダウンジャケットとコート",
+   "pos": "50% 40%",
+   "title": "Puffers 8 - various",
+   "by": "Premeditated Chaos",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Puffers_8_-_various.jpg"
+  },
+  "nb": {
+   "alt": "ニューバランスの店の入口",
+   "pos": "50% 50%",
+   "title": "HK TKT 大角咀 Tai Kok Tsui 奧海城 Olympian City mall shop New Balance clothing September 2021 SS2 01",
+   "by": "DAIAZLN oka",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:HK_TKT_%E5%A4%A7%E8%A7%92%E5%92%80_Tai_Kok_Tsui_%E5%A5%A7%E6%B5%B7%E5%9F%8E_Olympian_City_mall_shop_New_Balance_clothing_September_2021_SS2_01.jpg"
+  },
+  "lv": {
+   "alt": "夜のルイ・ヴィトン大阪御堂筋の建物",
+   "pos": "45% 50%",
+   "title": "Louis Vuitton Osaka Midosuji Street",
+   "by": "Mr.ちゅらさん",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Louis_Vuitton_Osaka_Midosuji_Street.jpg"
+  },
+  "flannel": {
+   "alt": "ラックに掛かったチェックのネルシャツ",
+   "pos": "30% 50%",
+   "title": "Flannel shirts in Longreach, Queensland, 2024, 01",
+   "by": "Kgbo",
+   "lic": "CC BY-SA 4.0",
+   "licurl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "url": "https://commons.wikimedia.org/wiki/File:Flannel_shirts_in_Longreach,_Queensland,_2024,_01.jpg"
+  }
+ },
+ "new": [
+  {
+   "img": "down",
+   "cap": "ダウンの参考写真(別の商品)",
+   "t": "ユニクロ×セオリーのダウン",
+   "price": "1月1日発売 16,900円、19,900円",
+   "b": "メンズはフード付きジャケット、レディースはコートで、各2色です。風を防ぎ、小雨をはじきます。2012年の共同企画のダウンを新しくしたものです。",
+   "src": [
+    [
+     "WWDJAPAN",
+     "https://www.wwdjapan.com/articles/2572031"
+    ]
+   ]
+  },
+  {
+   "img": "nb",
+   "cap": "ニューバランスの店(香港)",
+   "t": "ニューバランスのひつじ年コレクション",
+   "price": "1月1日発売 靴は13,600円から",
+   "b": "靴10種類と服が出ます。毛足の長い素材や、キルト風の刺しゅうが特徴です。直営店とアトモス(一部の店を除く)で買えます。",
+   "src": [
+    [
+     "FASHIONSNAP",
+     "https://www.fashionsnap.com/article/2026-12-29/new-balance-lunar-new-year/"
+    ]
+   ]
+  },
+  {
+   "img": "lv",
+   "cap": "ルイ・ヴィトン大阪御堂筋",
+   "t": "ルイ・ヴィトン×キース・ヘリング",
+   "price": "1月1日発売 価格は記事に記載なし",
+   "b": "人が踊る絵やハートなど、ヘリングの作品をバッグ、服、靴、スカーフに使ったコレクションです。",
+   "src": [
+    [
+     "WWDJAPAN",
+     "https://www.wwdjapan.com/articles/2552420"
+    ]
+   ]
+  }
+ ],
+ "more": [
+  {
+   "d": "1月1日",
+   "t": "リーバイス×ジャーナルスタンダード レリューム",
+   "b": "デニムジャケット19,800円、デニムパンツ18,700円。",
+   "src": [
+    [
+     "WWDJAPAN 初売りの注目コラボ",
+     "https://www.wwdjapan.com/articles/2585661"
+    ]
+   ]
+  },
+  {
+   "d": "1月1日",
+   "t": "タイオン×エディー・バウアー",
+   "b": "「スカイライナー」をもとにしたダウン。リップストップ素材22,000円、合成皮革29,700円。",
+   "src": [
+    [
+     "WWDJAPAN 初売りの注目コラボ",
+     "https://www.wwdjapan.com/articles/2585661"
+    ]
+   ]
+  },
+  {
+   "d": "1月1日",
+   "t": "ドクターマーチンのひつじ年モデル",
+   "b": "3ホールの靴28,600円、8ホールのブーツ33,000円など。",
+   "src": [
+    [
+     "WWDJAPAN 今週の発売",
+     "https://www.wwdjapan.com/articles/2584153"
+    ]
+   ]
+  },
+  {
+   "d": "1月2日",
+   "t": "ヨーク×グラフペーパー",
+   "b": "ワークジャケット82,500円、ニット68,200円、パンツ46,200円からなど7種類。",
+   "src": [
+    [
+     "WWDJAPAN",
+     "https://www.wwdjapan.com/articles/2585249"
+    ]
+   ]
+  },
+  {
+   "d": "1月2日",
+   "t": "ナンガ×阪神タイガース",
+   "b": "虎柄と黒の両面で着られるダウン66,000円、ダウンマフラー12,100円。",
+   "src": [
+    [
+     "WWDJAPAN",
+     "https://www.wwdjapan.com/articles/2585197"
+    ]
+   ]
+  },
+  {
+   "d": "1月中旬",
+   "t": "無印良品の春の服",
+   "b": "メンズのカポック混デニムカバーオール7,990円、MUJI Laboのブルゾン12,900円。日程は変わることがあります。",
+   "src": [
+    [
+     "トラベル Watch",
+     "https://travel.watch.impress.co.jp/docs/news/2165747.html"
+    ]
+   ]
+  },
+  {
+   "d": "1月25日",
+   "t": "GU×ロクのフリルシャツ再販売",
+   "b": "全国の店で再販売します。チェック柄は春の素材で新しく出ます。",
+   "src": [
+    [
+     "GU公式X",
+     "https://x.com/gu_global/status/2132392653547569310"
+    ]
+   ]
+  }
+ ],
+ "trend": [
+  {
+   "color": "#a9dcc3",
+   "cap": "ミントグリーンの色見本",
+   "t": "ミント色の服",
+   "price": "ファッション部門1位(女性676人の調査)",
+   "b": "服、バッグ、靴、ネイルまでミントグリーンでそろえる「ミントコア」です。白やデニムと合わせやすい色とされています。調査は2026年9月から10月です。",
+   "src": [
+    [
+     "SHIBUYA109 lab. トレンド大賞2026",
+     "https://www.shibuya109.co.jp/shibuya109lab/reports/261110/"
+    ]
+   ]
+  },
+  {
+   "img": "hussar",
+   "cap": "デザインのもとになった軍服(ノルウェーの博物館所蔵)",
+   "t": "ナポレオンジャケット",
+   "price": "同じ調査で3位",
+   "b": "FASHIONSNAPも下半期の注目アイテムに選びました。スナイデルの1着は約1か月で全色が売り切れています。",
+   "src": [
+    [
+     "SHIBUYA109 lab. トレンド大賞2026",
+     "https://www.shibuya109.co.jp/shibuya109lab/reports/261110/"
+    ],
+    [
+     "FASHIONSNAP 2026年下半期のアイテム",
+     "https://www.fashionsnap.com/article/2026-second-half-items/"
+    ]
+   ]
+  },
+  {
+   "img": "fleece",
+   "cap": "ユニクロの店に並ぶフリース",
+   "t": "フリース",
+   "price": "ドン・キホーテは計画の120%超",
+   "b": "11月までの売れ行きの数字です。FASHIONSNAPは、平成を懐かしむ流行、暖冬、物価高を理由に挙げています。",
+   "src": [
+    [
+     "FASHIONSNAP 2026年下半期のアイテム",
+     "https://www.fashionsnap.com/article/2026-second-half-items/"
+    ]
+   ]
+  },
+  {
+   "img": "casio",
+   "cap": "カシオ F-91W",
+   "t": "カシオの手ごろな腕時計",
+   "price": "時計の売上 25.8%増",
+   "b": "2026年4月から9月のカシオの時計事業の数字で、1,078億円でした。多くが数千円のモデルが、世界で人気だと伝えています。",
+   "src": [
+    [
+     "FASHIONSNAP 2026年下半期のアイテム",
+     "https://www.fashionsnap.com/article/2026-second-half-items/"
+    ]
+   ]
+  },
+  {
+   "img": "flannel",
+   "cap": "ネルシャツの参考写真",
+   "t": "ネルシャツとチェックシャツ",
+   "price": "古着店JAMの売上の伸び 1位と2位",
+   "b": "2025年12月から2026年11月までの売上を、前の年と比べた順位です。3位は半袖ポロシャツ、4位はチノパンでした。",
+   "src": [
+    [
+     "WWDJAPAN",
+     "https://www.wwdjapan.com/articles/2584552"
+    ]
+   ]
+  },
+  {
+   "img": "skirt",
+   "cap": "スカートの参考写真(香港の店)",
+   "t": "スカート",
+   "price": "2027年春夏の仕入れ 16%増",
+   "b": "卸売りサービスJoorで小売店が注文した量を、前の年の春夏と比べた数字です。長さがわかるスカートの51%がミディ丈でした。",
+   "src": [
+    [
+     "FashionUnited",
+     "https://fashionunited.jp/news/fashion/2027nian-chun-xia-sukatotorendo-siruetutonoshua-xin-niban-ixiao-mai-nomai-ifu-kega16-zeng/20261111580678"
+    ]
+   ]
+  }
+ ],
+ "next": [
+  {
+   "d": "レディース",
+   "t": "緑とメタリックの色、まっすぐなジーンズ",
+   "b": "FashionUnitedが2027年春夏のショーから挙げた流行です。緑はシャネル、プラダ、ロエベ、メタリックはサンローラン、ディオール、バルマンに出ました。",
+   "src": [
+    [
+     "FashionUnited 2027年春夏",
+     "https://fashionunited.jp/specials/spring-summer-2027-fashion-trends"
+    ]
+   ]
+  },
+  {
+   "d": "メンズ",
+   "t": "茶やベージュの「デザートカラー」、赤と黒、細身の服",
+   "b": "FASHIONSNAPが2027年春夏のメンズのショーから挙げた流行です。ゆったりした服も多く、二極化していると書いています。",
+   "src": [
+    [
+     "色と素材",
+     "https://www.fashionsnap.com/article/menstrend-27ss-color/"
+    ],
+    [
+     "アイテムとスタイル",
+     "https://www.fashionsnap.com/article/menstrend-27ss-item/"
+    ]
+   ]
+  },
+  {
+   "d": "Z世代",
+   "t": "チャイナボタンなどの東洋風、小鹿柄、バラのモチーフ",
+   "b": "SHIBUYA109 lab.の2027年の予測です。有効回答は15歳から24歳の女性40人と少なめです。",
+   "src": [
+    [
+     "SHIBUYA109 lab. トレンド予測2027",
+     "https://www.shibuya109.co.jp/shibuya109lab/reports/20261208/"
+    ]
+   ]
+  }
+ ]
+}
